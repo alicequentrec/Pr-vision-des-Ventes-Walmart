@@ -1,0 +1,36 @@
+﻿# Configuration pour la prévision des ventes Walmart — ESILV
+paths:
+  train: "train.csv"
+  features: "features.csv"
+  stores: "stores.csv"
+  test: "test.csv"
+  model_reg: "modele_regression.pkl"
+  model_clf: "modele_classification.pkl"
+
+params:
+  seed: 42
+  test_size: 0.2
+  sampling_rate: 0.5 # en
+  seuil_RMSE: 10 # en %
+
+features:
+  numeric:
+    - "Size"
+    - "Temperature"
+    - "Fuel_Price"
+    - "CPI"
+    - "Unemployment"
+    - "MarkDown1"
+    - "MarkDown2"
+    - "MarkDown3"
+    - "MarkDown4"
+    - "MarkDown5"
+    - "Week"
+    - "Month"
+    - "Year"
+    - "Quarter"
+    - "IsHoliday_int"
+    - "Type_enc"
+    - "Dept"
+  target_reg: "Weekly_Sales"
+  target_clf: "Sales_Class"
